@@ -71,14 +71,14 @@ describe("on-curve-delegation-kit", async () => {
   console.log("Validator:", validatorAddress);
 
   // Ensure test wallets have SOL
-  beforeAll(async () => {
-    await airdropSolIfNeeded(
-      connection.clusterUrlHttp,
-      connection.clusterUrlWs,
-      userAddress,
-      2
-    );
-  }, TEST_TIMEOUT);
+  // beforeAll(async () => {
+  //   await airdropSolIfNeeded(
+  //     connection.clusterUrlHttp,
+  //     connection.clusterUrlWs,
+  //     userAddress,
+  //     2
+  //   );
+  // }, TEST_TIMEOUT);
 
   it(
     "Assign owner + Delegate on-curve account",
